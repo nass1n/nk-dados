@@ -1,1 +1,1 @@
-{"ativo":"VVEO3","fechamentoAtivo":0.57,"pregao":"2026-12-03","selic":13.75,"series":[{"ticker":"VVEOL20","tipo":"call","strike":2,"vencimento":"2026-12-18","premio":0.05,"dataUltimoNegocio":"2026-11-24","negocios":0,"volume":0,"vi":null,"delta":null,"gama":null,"theta":null,"vega":null}]}
+{"ativo":"VVEO3","fechamentoAtivo":0.57,"pregao":"2026-12-04","selic":13.75,"series":[{"ticker":"VVEOL20","tipo":"call","strike":2,"vencimento":"2026-12-18","premio":0.05,"dataUltimoNegocio":"2026-11-24","negocios":0,"volume":0,"vi":null,"delta":null,"gama":null,"theta":null,"vega":null}]}
