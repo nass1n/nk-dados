@@ -1,1 +1,0 @@
-{"ativo":"IFCM3","fechamentoAtivo":0.69,"pregao":"2026-12-17","selic":13.75,"series":[{"ticker":"IFCMX100","tipo":"put","strike":1,"vencimento":"2026-12-18","premio":0.28,"dataUltimoNegocio":"2026-12-07","negocios":0,"volume":0,"vi":165.7687,"delta":-0.7852,"gama":1.2598,"theta":-0.0033,"vega":0.0004}]}
