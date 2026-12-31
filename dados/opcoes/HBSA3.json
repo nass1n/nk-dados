@@ -1,0 +1,1 @@
+{"ativo":"HBSA3","fechamentoAtivo":3.51,"pregao":"2026-12-30","selic":13.75,"series":[{"ticker":"HBSAB360","tipo":"call","strike":3.6,"vencimento":"2027-02-19","premio":0.29,"dataUltimoNegocio":"2026-12-30","negocios":1,"volume":870,"vi":59.9862,"delta":0.5278,"gama":0.5223,"theta":-0.0054,"vega":0.0051}]}

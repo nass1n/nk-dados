@@ -1,0 +1,1 @@
+{"ativo":"MLAS3","fechamentoAtivo":2.18,"pregao":"2026-12-30","selic":13.75,"series":[{"ticker":"MLASM200","tipo":"put","strike":2,"vencimento":"2027-01-15","premio":0.02,"dataUltimoNegocio":"2026-12-30","negocios":12,"volume":6006,"vi":49.8208,"delta":-0.1662,"gama":1.1525,"theta":-0.0025,"vega":0.0011}]}
